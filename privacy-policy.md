@@ -52,7 +52,7 @@ Google Mobile Ads SDK が収集するデータは、TLS（Transport Layer Securi
 
 ### 7. 子どもについて
 
-本アプリは子どもを主たる対象として設計されたものではありません。本アプリは全年齢を対象としています。
+本アプリは子どもを主たる対象として設計されたものではありません。本アプリの対象年齢は13歳以上です。
 
 ### 8. 本ポリシーの変更
 
@@ -112,7 +112,7 @@ Data collected by the Google Mobile Ads SDK is encrypted in transit using TLS (T
 
 ### 7. Children
 
-This app is not designed primarily for children. This app is intended for all ages.
+This app is not designed primarily for children. This app is intended for users aged 13 and over.
 
 ### 8. Changes to This Policy
 
